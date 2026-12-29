@@ -4,32 +4,93 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Chuka Labs</title>
-  <meta name="description" content="Chuka Labs makes small, focused apps. Home of BabyGram, the baby tracker." />
+  <meta name="description" content="Chuka Labs is an independent studio making small, focused apps. Home of BabyGram, the shared baby tracker." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&display=swap" rel="stylesheet" />
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 600px; margin: 60px auto; padding: 0 20px; color: #222; line-height: 1.6; }
-    h1 { color: #2d3436; margin-bottom: 4px; }
-    .tag { color: #636e72; margin-top: 0; }
-    .app { border: 1px solid #dfe6e9; border-radius: 12px; padding: 16px 20px; margin: 28px 0; }
-    .app h2 { margin: 0 0 4px; font-size: 1.2rem; }
-    a { color: #0984e3; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    footer { margin-top: 48px; color: #636e72; font-size: .9rem; }
+    :root {
+      --navy: #1F2B3E;
+      --ink-soft: #4A5566;
+      --line: #D5DDE3;
+      --paper: #FFFFFF;
+      --mist: #DBE8E6;
+      --teal: #4D8B82;
+      --teal-deep: #3E7369;
+      --display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+      --body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--navy); font: 17px/1.6 var(--body); }
+    a { color: var(--teal-deep); }
+    a:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; border-radius: 6px; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+    .bar { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; border-bottom: 1px solid var(--line); }
+    .brand { color: var(--navy); text-decoration: none; font: 700 20px/1 var(--display); }
+    .bar nav { display: flex; gap: 24px; }
+    .bar nav a { color: var(--ink-soft); text-decoration: none; font-weight: 500; }
+    .bar nav a:hover { color: var(--navy); }
+
+    .intro { padding: 96px 0 72px; }
+    h1 { font: 700 clamp(40px, 6.4vw, 72px)/1.0 var(--display); letter-spacing: -0.025em; margin: 0 0 24px; max-width: 12em; }
+    .intro p { font-size: 19px; color: var(--ink-soft); max-width: 32em; margin: 0; }
+
+    .apps h2 { font: 600 15px/1 var(--body); color: var(--ink-soft); margin: 0 0 16px; }
+    .app { display: grid; grid-template-columns: 88px 1fr; gap: 24px; align-items: start; background: var(--mist); border-radius: 24px; padding: 28px; }
+    .app img { width: 88px; height: 88px; object-fit: cover; border-radius: 20px; }
+    .app h3 { font: 700 28px/1.1 var(--display); margin: 4px 0 8px; }
+    .app p { margin: 0 0 16px; color: var(--ink-soft); max-width: 34em; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+    .links a { font-weight: 600; }
+
+    footer { margin-top: 96px; padding: 28px 0 40px; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: 15px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+    footer a { color: var(--ink-soft); }
+
+    @media (max-width: 640px) {
+      .intro { padding: 56px 0 48px; }
+      .app { grid-template-columns: 1fr; padding: 24px; gap: 16px; }
+      .app img { width: 72px; height: 72px; border-radius: 16px; }
+    }
   </style>
 </head>
 <body>
-  <h1>Chuka Labs</h1>
-  <p class="tag">Small, focused apps for everyday life.</p>
+  <div class="wrap">
+    <header class="bar">
+      <a class="brand" href="/">Chuka Labs</a>
+      <nav>
+        <a href="#apps">Apps</a>
+        <a href="mailto:contact@chukalabs.com">Contact</a>
+      </nav>
+    </header>
 
-  <div class="app">
-    <h2>BabyGram</h2>
-    <p>Baby activity tracker for parents and caregivers: feeds, sleep, diapers and growth, shared with everyone who helps.</p>
-    <p>
-      <a href="https://apps.apple.com/app/id6774728117">App Store</a> ·
-      <a href="https://play.google.com/store/apps/details?id=com.chuka.babygram">Google Play</a> ·
-      <a href="https://babygram.chukalabs.com/">Support &amp; policies</a>
-    </p>
+    <main>
+      <section class="intro">
+        <h1>Small apps that do one job well.</h1>
+        <p>Chuka Labs is an independent studio. Each app is built, answered and looked after by one person, so it stays simple and gets better from real use.</p>
+      </section>
+
+      <section class="apps" id="apps">
+        <h2>Apps</h2>
+        <article class="app">
+          <img src="assets/babygram-icon.png" alt="BabyGram app icon" width="88" height="88" />
+          <div>
+            <h3>BabyGram</h3>
+            <p>A shared baby tracker for feeds, sleep, diapers and growth, so everyone who looks after your baby sees the same day.</p>
+            <div class="links">
+              <a href="https://apps.apple.com/app/id6774728117">App Store</a>
+              <a href="https://play.google.com/store/apps/details?id=com.chuka.babygram">Google Play</a>
+              <a href="https://babygram.chukalabs.com/">Support and policies</a>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <span>Chuka Labs</span>
+      <a href="mailto:contact@chukalabs.com">contact@chukalabs.com</a>
+    </footer>
   </div>
-
-  <footer>Contact: <a href="mailto:hello@chukalabs.com">hello@chukalabs.com</a></footer>
 </body>
 </html>

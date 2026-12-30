@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Chuka Labs</title>
-  <meta name="description" content="Chuka Labs is an independent studio making small, focused apps. Home of BabyGram, the shared baby tracker." />
+  <meta name="description" content="Chuka Labs is an independent studio making small, focused apps. Home of BabyGram, Chuka Notes and PulsePlay." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&display=swap" rel="stylesheet" />
@@ -38,6 +38,7 @@
 
     .apps h2 { font: 600 15px/1 var(--body); color: var(--ink-soft); margin: 0 0 16px; }
     .app { display: grid; grid-template-columns: 88px 1fr; gap: 24px; align-items: start; background: var(--mist); border-radius: 24px; padding: 28px; }
+    .app + .app { margin-top: 16px; }
     .app img { width: 88px; height: 88px; object-fit: cover; border-radius: 20px; }
     .app h3 { font: 700 28px/1.1 var(--display); margin: 4px 0 8px; }
     .app p { margin: 0 0 16px; color: var(--ink-soft); max-width: 34em; }
@@ -81,6 +82,29 @@
               <a href="https://apps.apple.com/app/id6774728117">App Store</a>
               <a href="https://play.google.com/store/apps/details?id=com.chuka.babygram">Google Play</a>
               <a href="https://babygram.chukalabs.com/">Support and policies</a>
+            </div>
+          </div>
+        </article>
+        <article class="app">
+          <img src="assets/chukanotes-icon.png" alt="Chuka Notes app icon" width="88" height="88" />
+          <div>
+            <h3>Chuka Notes</h3>
+            <p>Private notes and to-do lists with handwriting scan and reminders you type in plain words. No account, no cloud: your notes stay on your device.</p>
+            <div class="links">
+              <a href="https://apps.apple.com/app/id6848967026">App Store</a>
+              <a href="https://play.google.com/store/apps/details?id=com.app.chukanotes">Google Play</a>
+            </div>
+          </div>
+        </article>
+        <article class="app">
+          <img src="assets/pulseplay-icon.png" alt="PulsePlay app icon" width="88" height="88" />
+          <div>
+            <h3>PulsePlay</h3>
+            <p>A music player for the songs you already own, with albums, artists, smart playlists and track trimming.</p>
+            <div class="links">
+              <a href="https://apps.apple.com/app/id6827858765">App Store</a>
+              <a href="https://play.google.com/store/apps/details?id=com.chuka.pulseplay">Google Play</a>
+              <a href="https://fco2.github.io/pulseplay-privacy/">Privacy policy</a>
             </div>
           </div>
         </article>
